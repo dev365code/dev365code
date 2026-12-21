@@ -1,8 +1,8 @@
 <!-- profile:start (rendered by render.py -- edit render.py, not this block) -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-dark.svg?v=d5b1073df3">
-    <img alt="dev365code - OS: macOS 26.5.1, Linux / Location: Seoul, KR / Languages.Programming: Python, Java, JavaScript / Languages.Real: Korean, English / Hobbies: algorithmic trading, jigsaw puzzles / iirds-validate: 254 rules, 0.10.0 / vdi2770-validate: 44 rules, 1.1.0 / aas-submodel-validate: 470 rules, 1.2.0 / Email: zero8004paz@gmail.com / GitHub: dev365code / Commits: 9,846 (9,644 in 2026) / Latest push: standards-watch, 2026-12-19" src="profile-light.svg?v=b296c85a27" width="982">
+    <source media="(prefers-color-scheme: dark)" srcset="profile-dark.svg?v=3b38ba2130">
+    <img alt="dev365code - OS: macOS 26.5.1, Linux / Location: Seoul, KR / Languages.Programming: Python, Java, JavaScript / Languages.Real: Korean, English / Hobbies: algorithmic trading, jigsaw puzzles / iirds-validate: 254 rules, 0.10.0 / vdi2770-validate: 44 rules, 1.1.0 / aas-submodel-validate: 470 rules, 1.2.0 / Email: zero8004paz@gmail.com / GitHub: dev365code / Commits: 9,889 (9,687 in 2026) / Latest push: standards-watch, 2026-12-20" src="profile-light.svg?v=ac09c2012d" width="982">
   </picture>
 </div>
 <!-- profile:end -->
